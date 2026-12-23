@@ -1,0 +1,23 @@
+[project]
+name = "pyclasswiz-pro"
+version = "2.0.0"
+description = "Scientific, Symbolic, Engineering & Graphing Desktop Calculator"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+qt_api = "pyside6"
+testpaths = ["tests"]
